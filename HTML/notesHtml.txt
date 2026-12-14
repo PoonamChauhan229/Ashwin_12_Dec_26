@@ -1,0 +1,45 @@
+HTML >> HYPERTEXT MARKUP LANGUAGES
+     >> Structure of the WebPage -- 
+     >> tags >> webPgage
+
+first WebPage
+.html  >> extension 
+
+individual files >> name xyz.html || anyname.html
+project >> index.html  >> root of the project 
+
+Fountian Pens >> Pen(Structure) >> refilling ()
+
+
+tags in html
+not using tags >> plain text on the WebPage
+display the content on the browser
+
+right click > browser > inspect 
+
+
+tags >>
+elemnts >> content + tag
+p >> paragraph >> opening & closing tag
+headings tags >> new line >> block level elemnts
+h1 - h6
+attributes
+
+same line >> inline elemnts
+anchor tag >>a 
+
+image tag >> add a image (attributes)>> adjust height & width (attributes) || alt >> alternate name
+directly take it from internet
+download & put from the file 
+link for that image
+selfclosing tag
+src="link of the image" 
+height="height in nums" 
+width="width in nums"
+alt =alternate name
+internet images
+>> png image file 
+>> get a minimal path link 
+
+
+inline and block level elemnts
