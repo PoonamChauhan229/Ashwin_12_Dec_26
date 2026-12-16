@@ -58,3 +58,17 @@ along with span tag
 <span><b>highlight</b></span>
 Dolore >italic
 <span><i>Dolore</i></span>  
+
+want to add a background color blue to a HTML document ?
+style > body tag > background-color:blue
+
+fontcolor/textcolor : yellow
+<p style=color:yellow>paragraph</p> >> inline css >> immediate fix >> highest priorty
+
+strong tag >> similar to bold
+mark tag  >> yellow color
+small tag >> font smaller
+del tag   >> deleted text
+ins tag   >>insert >> underline
+sub tag   >> subscript
+sup tag   >>superscript
