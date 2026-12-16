@@ -43,3 +43,18 @@ internet images
 
 
 inline and block level elemnts
+
+style attribute in html >> in css 
+
+highlight purpose
+bold      - b tag
+underline - u tag
+italic    - i tag
+opening closing tag
+along with span tag  
+<b></b>
+<u></u>
+<i></i>
+<span><b>highlight</b></span>
+Dolore >italic
+<span><i>Dolore</i></span>  
