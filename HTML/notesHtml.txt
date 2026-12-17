@@ -72,3 +72,23 @@ del tag   >> deleted text
 ins tag   >>insert >> underline
 sub tag   >> subscript
 sup tag   >>superscript
+
+
+Quotation tags
+blockquote
+<blockquote></blockquote>
+quote
+<q></q>
+
+Comments
+Ctrl / >> use ur both headings
+single line / multiple line same
+notification / reminders/remember/other people to understand
+<!-- content -->
+
+style set >> red , yellow 
+colors >>RGB,HEX,HSL
+rgb(no,no,no)
+HEX >> 7 characters >> #cd32b1
+hsl(no,%,%)
+

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+</head>
+<body>
+    <!-- table -->
+     <!-- attributes 
+        border >> lines > rows , cols , outside thick border 
+        cellspacing
+        cellpadding 
+        width (optional)
+        rowspan >> merging 2 rows >> create th >> td
+        colspan >> merging 2 cols >> thead / td part
+     -->
+     <table border="1" cellpadding="0" cellspacing="0" 
+     width="100%"
+     >
+        <thead>
+            <!-- th details >> name , roll , email ..etc >> bold letters-->
+            <tr>
+                <th>Name</th>
+                <th>Roll No</th>
+                <th>Email</th>
+                <th>Phone Number</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- actual data with td -->
+            <tr>
+                <td>Ashwin</td>
+                <td>23</td>
+                <td>ashwin@gmail.com</td>
+                <td>87878886786</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Jas</td>
+                <td>45</td>
+                <td>jas@gmail.com</td>
+                <td>66565656</td>
+                <td>B</td>
+            </tr>
+            <tr>
+                <td>Poonam</td>
+                <td>34</td>
+                <td>poonam@gmail.com</td>
+                <td>676554434</td>
+                <td>C</td>
+            </tr>
+        </tbody>
+     </table>
+
+     <!-- new table -->
+      <br><br>
+       <table border="1" cellpadding="0" cellspacing="0" 
+     width="100%"
+     >
+        <thead>
+            <!-- th details >> name , roll , email ..etc >> bold letters-->
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Roll No</th>
+                <th>Email</th>
+                <th>Phone Number</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- actual data with td -->
+            <tr>
+                <td colspan="2">Ashwin B</td>
+                <td>23</td>
+                <td>ashwin@gmail.com</td>
+                <td>87878886786</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td colspan="2">Jas C</td>
+                <td>45</td>
+                <td>jas@gmail.com</td>
+                <td>66565656</td>
+                <td>B</td>
+            </tr>
+            <tr>
+                <td colspan="2">Poonam O</td>
+                <td>34</td>
+                <td>poonam@gmail.com</td>
+                <td>676554434</td>
+                <td>C</td>
+            </tr>
+        </tbody>
+     </table>
+
+     <!-- new table -->
+      <br><br>
+      <table border="1" cellpadding="0" cellspacing="0" 
+     width="100%"
+     >
+        <thead>
+            <!-- th details >> name , roll , email ..etc >> bold letters-->
+            <tr>
+                <th colspan="2">Name</th>
+                <th>Roll No</th>
+                <th>Email</th>
+                <th>Phone Number</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- actual data with td -->
+            <tr>
+                <td>Ashwin</td>
+                <td>B</td>
+                <td>23</td>
+                <td>ashwin@gmail.com</td>
+                <td>87878886786</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Jas</td>
+                <td>C</td>
+                <td>45</td>
+                <td>jas@gmail.com</td>
+                <td>66565656</td>
+                <td>B</td>
+            </tr>
+            <tr>
+                <td>Poonam</td>
+                <td>O</td>
+                <td>34</td>
+                <td>poonam@gmail.com</td>
+                <td>676554434</td>
+                <td>C</td>
+            </tr>
+        </tbody>
+     </table>
+
+     <!-- row span table -->
+      <br><br>
+        <table border="1" cellpadding="0" cellspacing="0" 
+     width="100%"
+     >
+        <thead>
+            <!-- th details >> name , roll , email ..etc >> bold letters-->
+            <tr>
+                <th rowspan="2">Name</th>
+                <th>Roll No</th>
+                <th>Email</th>
+                <th>Phone Number</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- actual data with td -->
+            <tr rowspan="2">
+                <td>Ashwin</td>
+                <td>23</td>
+                <td>ashwin@gmail.com</td>
+                <td>87878886786</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Jas</td>
+                <td>45</td>
+                <td>jas@gmail.com</td>
+                <td>66565656</td>
+                <td>B</td>
+            </tr>
+            <tr>
+                <td>Poonam</td>
+                <td>34</td>
+                <td>poonam@gmail.com</td>
+                <td>676554434</td>
+                <td>C</td>
+            </tr>
+        </tbody>
+     </table>
+</body>
+</html>
